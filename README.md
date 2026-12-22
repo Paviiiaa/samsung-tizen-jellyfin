@@ -85,7 +85,6 @@ de Tizen para diagnosticar la conexion e instalar el paquete.
 | Resolucion de incidencias | [Troubleshooting](docs/troubleshooting.md) |
 | Compatibilidad | [Hardware y software](docs/compatibility.md) |
 | Diagnostico | [Scripts PowerShell](scripts/) |
-| Evidencias | [Capturas](screenshots/) |
 
 ## Conocimientos aplicados
 
