@@ -1,0 +1,10 @@
+*.wgt
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+*.log
+private/
+downloads/
